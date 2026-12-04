@@ -1,0 +1,517 @@
+
+/* =========================
+   1. PENGATURAN DASAR
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8ff;
+    color: #142d55;
+}
+
+/* =========================
+   2. NAVBAR
+========================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 6%;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 3px 15px #00000010;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 21px;
+    font-weight: bold;
+    color: #123b78;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #18345c;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2878e5;
+}
+
+.nav-button,
+.button {
+    display: inline-block;
+    background: #153e7b;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* =========================
+   3. HOME
+========================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 70px 7%;
+    min-height: 510px;
+    background: linear-gradient(120deg, #eaf3ff, #c6ddff);
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.label {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: #d9eaff;
+    color: #225ca6;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span,
+h2 span {
+    color: #2876d4;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.periode {
+    font-weight: bold;
+    color: #315b91;
+    margin-top: 20px;
+}
+
+/* =========================
+   4. PENGATURAN SECTION
+========================= */
+.section {
+    padding: 80px 7%;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    line-height: 1.8;
+}
+
+/* =========================
+   5. PROFIL DUDI
+========================= */
+#profil {
+    width: 100%;
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #ffffff;
+    gap: 20px;
+}
+
+/* GAMBAR PROFIL */
+#profil .profile-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#profil .profile-image img {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 0 auto;
+}
+
+/* TEKS PROFIL */
+#profil .profile-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#profil .profile-text .label {
+    margin-bottom: 20px;
+}
+
+#profil .profile-text h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#profil .profile-text h3 {
+    text-align: center;
+    margin: 15px 0;
+}
+
+#profil .profile-text p {
+    width: 100%;
+    text-align: center;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* KOTAK DIVISI */
+#profil .info-box {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 15px auto;
+    padding: 25px 20px;
+    text-align: center;
+    background: #edf4ff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+#profil .info-box h3 {
+    margin: 0 0 12px;
+}
+
+#profil .info-box p {
+    margin: 0;
+}
+
+/* =========================
+   6. TIM KAMI
+========================= */
+.team-section {
+    background: #edf4ff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.team-card {
+    text-align: center;
+    padding: 25px 15px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #173e7012;
+}
+
+.team-card img {
+    width: 135px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 18px;
+    background: #dbeafe;
+}
+
+.team-card h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.team-card p {
+    color: #2876d4;
+    font-size: 13px;
+}
+
+/* =========================
+   7. DOKUMENTASI
+========================= */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #173e7012;
+    padding-bottom: 20px;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gallery-card h3,
+.gallery-card p {
+    margin: 12px 17px;
+}
+
+/* =========================
+   8. MANFAAT PKL
+========================= */
+.benefit-section {
+    background: #eaf3ff;
+}
+
+.benefit-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.benefit-card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 17px;
+    box-shadow: 0 5px 20px #173e7012;
+}
+
+.benefit-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.benefit-card h3 {
+    margin-bottom: 12px;
+}
+
+/* =========================
+   9. PENUTUP
+========================= */
+.closing {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    background: white;
+}
+
+.thank-you {
+    background: #eaf3ff;
+    border-radius: 25px;
+    padding: 65px 25px;
+    text-align: center;
+}
+
+.thank-you h2 {
+    font-size: 38px;
+    color: #1e5aab;
+}
+
+/* =========================
+   10. FOOTER
+========================= */
+footer {
+    background: #12366d;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.footer-logo img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.footer-logo h3 {
+    font-size: 18px;
+    color: white;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* =========================
+   11. RESPONSIVE TABLET
+========================= */
+@media (max-width: 850px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .closing {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .team-container,
+    .gallery,
+    .benefit-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* =========================
+   12. RESPONSIVE HP
+========================= */
+@media (max-width: 768px) {
+    #profil {
+        padding: 50px 15px;
+    }
+
+    #profil .info-box {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    #profil .profile-image img {
+        max-width: 250px;
+    }
+
+    .footer-logo h3 {
+        font-size: 15px;
+    }
+}
+
+
+/* PROFIL DUDI */
+#profil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.profile-text {
+    max-width: 900px;
+    margin-bottom: 30px;
+}
+
+.profile-text p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.profile-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 100%;
+    max-width: 900px;
+}
+
+.info-box {
+    background: #edf4ff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    transform: translateY(-5px);
+}
+
+.info-box h3 {
+    color: #183e70;
+    margin-bottom: 12px;
+}
+
+.info-box p {
+    color: #34445a;
+    line-height: 1.7;
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+    .profile-cards {
+        grid-template-columns: 1fr;
+    }
+}
