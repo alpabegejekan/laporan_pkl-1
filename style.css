@@ -515,3 +515,132 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+/* LAPORAN PKL INDIVIDU */
+
+.laporan-individu {
+    padding: 80px 6%;
+    background: #f3f7ff;
+}
+
+.judul-laporan {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.judul-laporan span {
+    color: #347fce;
+    background: #dcecff;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.judul-laporan h2 {
+    font-size: 34px;
+    color: #1e293b;
+    margin-top: 25px;
+}
+
+.judul-laporan h2 b {
+    color: #347fce;
+}
+
+.judul-laporan p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.laporan-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.laporan-card {
+    background: white;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    border: 1px solid #e6edf7;
+}
+
+.laporan-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(52,127,206,0.12);
+}
+
+.laporan-icon {
+    width: 55px;
+    height: 55px;
+    background: #e2efff;
+    color: #347fce;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.laporan-content span {
+    font-size: 11px;
+    color: #347fce;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.laporan-content h3 {
+    font-size: 17px;
+    color: #1e293b;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+.laporan-content p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 70px;
+}
+
+.btn-laporan {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #347fce;
+    color: white;
+    padding: 12px 17px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-laporan:hover {
+    background: #205fa5;
+}
+
+@media (max-width: 900px) {
+    .laporan-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .laporan-container {
+        grid-template-columns: 1fr;
+    }
+
+    .judul-laporan h2 {
+        font-size: 27px;
+    }
+}
